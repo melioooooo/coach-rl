@@ -1,0 +1,255 @@
+{
+  "gameMetadata": {
+    "id": "36ECB0524D6265537C570C96381515B0",
+    "name": "DataFrame_TEST",
+    "map": "TrainStation_P",
+    "version": 8,
+    "time": "1587139446",
+    "frames": 1053,
+    "score": {
+      "team0Score": 1,
+      "team1Score": 0
+    },
+    "goals": [
+      {
+        "frameNumber": 629,
+        "playerId": {
+          "id": "76561198204210241"
+        }
+      }
+    ],
+    "length": 26.93564,
+    "gameServerId": "713268",
+    "serverName": "EU707-Burnout6",
+    "matchGuid": "5569551611EA80CDB03AB4B78F6C9447",
+    "teamSize": 1,
+    "playlist": "CUSTOM_LOBBY"
+  },
+  "players": [
+    {
+      "id": {
+        "id": "76561198204210241"
+      },
+      "name": "Player",
+      "titleId": 15,
+      "score": 124,
+      "goals": 1,
+      "shots": 1,
+      "cameraSettings": {
+        "stiffness": 0.4,
+        "height": 110.0,
+        "transitionSpeed": 1.6,
+        "pitch": -3.0,
+        "swivelSpeed": 5.0,
+        "fieldOfView": 110.0,
+        "distance": 240.0
+      },
+      "loadout": {
+        "banner": 2539,
+        "boost": 32,
+        "car": 23,
+        "goalExplosion": 2702,
+        "skin": 4159,
+        "trail": 4229,
+        "wheels": 2819,
+        "version": 28,
+        "topper": 811,
+        "antenna": 3414,
+        "engineAudio": 0,
+        "wheelsPaint": 5,
+        "topperPaint": 3,
+        "primaryColor": 27,
+        "accentColor": 60,
+        "primaryFinish": 1980,
+        "accentFinish": 272,
+        "avatarBorderUserColor": "4278215167"
+      },
+      "isOrange": 0,
+      "stats": {
+        "boost": {
+          "boostUsage": 170.2949928126455,
+          "numSmallBoosts": 4,
+          "numLargeBoosts": 1,
+          "wastedCollection": 0.0,
+          "wastedUsage": 0.0,
+          "timeFullBoost": 0.112607405,
+          "timeLowBoost": 12.714523,
+          "timeNoBoost": 1.2158518,
+          "numStolenBoosts": 0,
+          "averageBoostLevel": 34.745033,
+          "wastedBig": 0.0,
+          "wastedSmall": 0.0
+        },
+        "distance": {
+          "timeClosestToBall": 26.93564,
+          "timeFurthestFromBall": 26.93564,
+          "timeCloseToBall": 12.311171
+        },
+        "positionalTendencies": {
+          "timeOnGround": 17.957094,
+          "timeLowInAir": 7.2324195,
+          "timeHighInAir": 0.0,
+          "timeInDefendingHalf": 16.16158,
+          "timeInAttackingHalf": 10.77406,
+          "timeInDefendingThird": 9.20995,
+          "timeInNeutralThird": 13.830074,
+          "timeInAttackingThird": 3.8956158,
+          "timeBehindBall": 19.97845,
+          "timeInFrontBall": 6.9571905,
+          "timeNearWall": 5.791073,
+          "timeInCorner": 0.4630594,
+          "timeOnWall": 5.791073
+        },
+        "averages": {
+          "averageSpeed": 12608.089
+        },
+        "controller": {
+          "isKeyboard": true,
+          "analogueSteeringInputPercent": 0.0,
+          "analogueThrottleInputPercent": 0.0,
+          "timeBallcam": 25.525185,
+          "timeHandbrake": 0.2453829
+        },
+        "speed": {
+          "timeAtSlowSpeed": 4.575557,
+          "timeAtSuperSonic": 0.0,
+          "timeAtBoostSpeed": 15.25359
+        },
+        "kickoffStats": {
+          "totalKickoffs": 2,
+          "numTimeGoToBall": 2,
+          "numTimeFirstTouch": 2,
+          "averageBoostUsed": 25.5
+        }
+      },
+      "timeInGame": 26.93564,
+      "firstFrameInGame": 1
+    }
+  ],
+  "teams": [
+    {
+      "playerIds": [
+        {
+          "id": "76561198204210241"
+        }
+      ],
+      "score": 1,
+      "isOrange": false,
+      "stats": {
+        "possession": {
+          "possessionTime": 21.714269503951073
+        }
+      }
+    },
+    {
+      "score": 0,
+      "isOrange": true
+    }
+  ],
+  "gameStats": {
+    "ballStats": {
+      "positionalTendencies": {
+        "timeOnGround": 15.621114,
+        "timeLowInAir": 26.825361,
+        "timeHighInAir": 0.0,
+        "timeInDefendingHalf": 11.578377,
+        "timeInAttackingHalf": 10.135893,
+        "timeInDefendingThird": 8.821491,
+        "timeInNeutralThird": 10.11668,
+        "timeInAttackingThird": 7.997469,
+        "timeBehindBall": 0.0,
+        "timeInFrontBall": 0.0,
+        "timeNearWall": 8.6762705,
+        "timeInCorner": 0.9884686,
+        "timeOnWall": 8.6762705
+      },
+      "averages": {
+        "averageSpeed": 13404.609
+      }
+    },
+    "kickoffs": [
+      {
+        "startFrameNumber": 112,
+        "endFrameNumber": 194
+      },
+      {
+        "startFrameNumber": 822,
+        "endFrameNumber": 885
+      }
+    ],
+    "kickoffStats": [
+      {
+        "startFrame": 112,
+        "touchFrame": 194,
+        "touchTime": 2.9177542,
+        "type": "UNKNOWN_KICKOFF_TYPE",
+        "touch": {
+          "players": [
+            {
+              "player": {
+                "id": "76561198204210241"
+              },
+              "kickoffPosition": "DIAGONAL",
+              "touchPosition": "BALL",
+              "playerPosition": {
+                "posX": -132.52,
+                "posY": 69.84,
+                "posZ": 139.94
+              },
+              "boost": 31.0,
+              "ballDist": 204.9936,
+              "startLeft": false,
+              "startPosition": {
+                "posX": -2047.62,
+                "posY": -2559.62,
+                "posZ": 17.01
+              }
+            }
+          ],
+          "kickoffGoal": 15.570752,
+          "firstTouchPlayer": {
+            "id": "76561198204210241"
+          }
+        }
+      },
+      {
+        "startFrame": 822,
+        "touchFrame": 885,
+        "touchTime": 2.294979,
+        "type": "UNKNOWN_KICKOFF_TYPE",
+        "touch": {
+          "players": [
+            {
+              "player": {
+                "id": "76561198204210241"
+              },
+              "kickoffPosition": "DIAGONAL",
+              "touchPosition": "BALL",
+              "playerPosition": {
+                "posX": 106.49,
+                "posY": -202.41,
+                "posZ": 104.72
+              },
+              "boost": 20.0,
+              "ballDist": 251.54762,
+              "startLeft": true,
+              "startPosition": {
+                "posX": 2047.62,
+                "posY": -2559.62,
+                "posZ": 17.01
+              }
+            }
+          ],
+          "firstTouchPlayer": {
+            "id": "76561198204210241"
+          }
+        }
+      }
+    ]
+  },
+  "version": 7,
+  "mutators": {
+    "ballType": "DEFAULT",
+    "gameMutatorIndex": -1
+  }
+}

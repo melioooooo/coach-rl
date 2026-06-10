@@ -1,0 +1,6 @@
+sprocket-rl-parser>=1.2.0
+pandas>=2.0.0
+matplotlib>=3.5.0
+plotly>=5.0.0
+numpy>=1.20.0
+protobuf>=5.0.0
